@@ -10,7 +10,7 @@ Please report any issues that you find to the [issues](https://github.com/contai
 * [buildah.io](https://buildah.io) - Blogs about Buildah
 * [podman.io](https://podman.io) - Blogs about Podman
 
-## Container Images
+## Buildah Container Images
 If you want to play with Buildah, we've a number of container images stored on [quay.io](https://quay.io/user/buildah) that have Fedora and a variety of Buildah versions installed on them that can be pulled and then a container created from the container images.  For more information check the [buildahimage](https://github.com/containers/buildah/tree/master/buildahimage) page on GitHub.
 
 ## Chat
